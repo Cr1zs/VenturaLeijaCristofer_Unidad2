@@ -7,16 +7,16 @@ require_once 'includes/session.php';
 iniciar_sesion_segura();
 verificar_sesion();
 
-// Directorios
-define('NEW_UPLOAD_DIR', 'C:/red-social-uploads/publicaciones');
-define('OLD_UPLOAD_DIR', __DIR__ . '/uploads/publicaciones');
+// Directorio CORREGIDO: Ruta única, robusta y compatible con Docker.
+// Esto apunta a /var/www/html/uploads/publicaciones
+define('UPLOAD_DIR', __DIR__ . '/../uploads/publicaciones');
 
-$id   = intval($_GET['id'] ?? 0);
+$id  = intval($_GET['id'] ?? 0);
 $type = $_GET['type'] ?? '';
 
 if ($type !== 'pub' || $id <= 0) {
-    http_response_code(404);
-    exit;
+  http_response_code(404);
+  exit;
 }
 
 // Buscamos el nombre del archivo en BD
@@ -25,21 +25,16 @@ $stmt->execute([$id]);
 $filename = $stmt->fetchColumn();
 
 if (!$filename) {
-    http_response_code(404);
-    exit;
+  http_response_code(404);
+  exit;
 }
 
-// Tratamos de servirlo primero desde el nuevo directorio
-$fileNew = NEW_UPLOAD_DIR . '/' . basename($filename);
-$fileOld = OLD_UPLOAD_DIR . '/' . basename($filename);
+// === LÓGICA SIMPLIFICADA PARA UN SOLO DIRECTORIO ===
+$file = UPLOAD_DIR . '/' . basename($filename);
 
-if (file_exists($fileNew)) {
-    $file = $fileNew;
-} elseif (file_exists($fileOld)) {
-    $file = $fileOld;
-} else {
-    http_response_code(404);
-    exit;
+if (!file_exists($file)) {
+  http_response_code(404);
+  exit;
 }
 
 // Ahora sí devolvemos el fichero con su MIME y tamaño
