@@ -1,0 +1,11 @@
+<IfModule mod_headers.c>
+  # Forzar HTTPS
+  Header always set Strict-Transport-Security "max-age=63072000; includeSubDomains; preload"
+  
+  # Tus otras cabeceras…
+  Header set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "DENY"
+  Header set X-XSS-Protection "1; mode=block"
+  Header set Referrer-Policy "strict-origin-when-cross-origin"
+  Header set Content-Security-Policy "default-src 'self'; script-src 'self' https://www.google.com https://www.gstatic.com; style-src 'self'; img-src 'self' data:; frame-src https://www.google.com;"
+</IfModule>

@@ -1,0 +1,86 @@
+[01:15:24] UID:4 ACT:login_failed DESC: IP:::1
+[01:15:32] UID:4 ACT:login_failed DESC: IP:::1
+[01:15:38] UID:4 ACT:login_success DESC: IP:::1
+[01:35:09] UID:1 ACT:login_failed DESC: IP:::1
+[01:35:16] UID:4 ACT:login_success DESC: IP:::1
+[04:26:34] UID:4 ACT:login_success DESC: IP:::1
+[04:28:54] UID:4 ACT:mensaje_enviado DESC:destinatario 5 IP:::1
+[04:29:20] UID:5 ACT:login_success DESC: IP:::1
+[04:29:37] UID:5 ACT:mensaje_enviado DESC:destinatario 4 IP:::1
+[04:29:46] UID:1 ACT:login_failed DESC: IP:::1
+[04:29:51] UID:1 ACT:login_failed DESC: IP:::1
+[04:30:00] UID:4 ACT:login_success DESC: IP:::1
+[04:45:46] UID:4 ACT:login_success DESC: IP:::1
+[04:46:47] UID:4 ACT:mensaje_enviado DESC:a 1 IP:::1
+[04:47:39] UID:4 ACT:publicacion_creada DESC:solo texto IP:::1
+[04:47:51] UID:4 ACT:publicacion_creada DESC:con imagen IP:::1
+[04:49:46] UID:6 ACT:registro DESC: IP:::1
+[04:50:10] UID:6 ACT:login_success DESC: IP:::1
+[04:53:46] UID:6 ACT:publicacion_creada DESC:con imagen IP:::1
+[05:04:56] UID:7 ACT:registro DESC: IP:::1
+[05:05:23] UID:7 ACT:login_success DESC: IP:::1
+[05:07:24] UID:7 ACT:publicacion_creada DESC:solo texto IP:::1
+[05:07:30] UID:7 ACT:publicacion_creada DESC:con imagen IP:::1
+[05:07:57] UID:7 ACT:publicacion_creada DESC:con imagen IP:::1
+[05:13:38] UID:4 ACT:login_success DESC: IP:::1
+[05:17:29] UID:4 ACT:usuario_eliminado DESC:uid 6 IP:::1
+[05:23:51] UID:4 ACT:publicacion_eliminada DESC:pid 12 IP:::1
+[05:23:51] UID:4 ACT:mensaje_enviado DESC:a 7 IP:::1
+[05:24:17] UID:7 ACT:login_success DESC: IP:::1
+[05:25:21] UID:4 ACT:login_success DESC: IP:::1
+[05:26:08] UID:7 ACT:login_success DESC: IP:::1
+[05:26:40] UID:4 ACT:login_success DESC: IP:::1
+[05:27:40] UID:4 ACT:publicacion_eliminada_admin DESC:pid 11 IP:::1
+[05:27:45] UID:4 ACT:publicacion_eliminada_admin DESC:pid 10 IP:::1
+[05:33:12] UID:4 ACT:publicacion_eliminada_admin DESC:Texto: a | Fecha: 2025-07-14 20:47:51 IP:::1
+[05:33:45] UID:4 ACT:login_success DESC: IP:::1
+[05:33:55] UID:4 ACT:publicacion_eliminada_admin DESC:Texto: Como estas? | Fecha: 2025-07-14 15:18:04 IP:::1
+[05:34:15] UID:5 ACT:login_success DESC: IP:::1
+[05:40:04] UID:4 ACT:login_success DESC: IP:::1
+[05:40:30] UID:5 ACT:login_success DESC: IP:::1
+[05:40:33] UID:5 ACT:publicacion_creada DESC:solo texto IP:::1
+[05:40:43] UID:5 ACT:publicacion_creada DESC:solo texto IP:::1
+[05:40:51] UID:5 ACT:publicacion_creada DESC:con imagen IP:::1
+[05:41:56] UID:4 ACT:login_success DESC: IP:::1
+[05:41:59] UID:4 ACT:publicacion_eliminada_admin DESC:Texto: asdasd | Fecha: 2025-07-14 21:40:51 IP:::1
+[05:41:59] UID:3 ACT:mensaje_enviado DESC:a 5 IP:::1
+[05:42:15] UID:5 ACT:login_success DESC: IP:::1
+[05:44:33] UID:5 ACT:publicacion_eliminada DESC:Texto: Imagen de i | Fecha: 2025-07-14 21:40:43 IP:::1
+[05:59:25] UID:5 ACT:mensaje_enviado DESC:a 4 IP:::1
+[06:03:56] UID:5 ACT:mensaje_enviado DESC:a 4 IP:::1
+[06:26:15] UID:5 ACT:login_success DESC: IP:::1
+[08:16:19] UID:4 ACT:login_success DESC: IP:::1
+[08:17:55] UID:4 ACT:mensaje_enviado DESC:a 5 IP:::1
+[08:18:20] UID:5 ACT:login_success DESC: IP:::1
+[08:34:31] UID:5 ACT:perfil_actualizado DESC: IP:::1
+[08:36:27] UID:5 ACT:perfil_actualizado DESC: IP:::1
+[08:43:24] UID:5 ACT:login_success DESC: IP:::1
+[08:43:43] UID:5 ACT:perfil_actualizado DESC: IP:::1
+[08:44:34] UID:5 ACT:perfil_actualizado DESC: IP:::1
+[08:51:15] UID:5 ACT:perfil_actualizado DESC: IP:::1
+[08:53:50] UID:5 ACT:login_success DESC: IP:::1
+[08:54:37] UID:5 ACT:publicacion_creada DESC:solo texto IP:::1
+[08:55:37] UID:5 ACT:publicacion_creada DESC:con imagen IP:::1
+[08:55:43] UID:5 ACT:publicacion_creada DESC:con imagen IP:::1
+[09:20:16] UID:5 ACT:publicacion_creada DESC:con imagen IP:::1
+[11:31:49] UID:4 ACT:login_success DESC: IP:::1
+[11:34:13] UID:5 ACT:login_success DESC: IP:::1
+[11:42:55] UID:5 ACT:login_success DESC: IP:::1
+[12:07:44] UID:5 ACT:publicacion_eliminada DESC:Texto: asd | Fecha: 2025-07-15 01:20:16 IP:::1
+[12:21:40] UID:5 ACT:publicacion_creada DESC:solo texto IP:::1
+[12:21:41] UID:5 ACT:publicacion_creada DESC:solo texto IP:::1
+[12:21:42] UID:5 ACT:publicacion_creada DESC:solo texto IP:::1
+[19:04:24] UID:4 ACT:login_success DESC: IP:::1
+[19:26:34] UID:4 ACT:login_success DESC: IP:::1
+[19:26:49] UID:4 ACT:login_success DESC: IP:::1
+[19:27:06] UID:4 ACT:login_success DESC: IP:::1
+[19:27:11] UID:4 ACT:perfil_actualizado DESC: IP:::1
+[19:27:54] UID:4 ACT:perfil_actualizado DESC: IP:::1
+[19:29:10] UID:4 ACT:mensaje_enviado DESC:a 5 IP:::1
+[19:29:31] UID:4 ACT:publicacion_creada DESC:con imagen IP:::1
+[19:30:01] UID:4 ACT:publicacion_creada DESC:con imagen IP:::1
+[19:30:45] UID:4 ACT:publicacion_creada DESC:solo texto IP:::1
+[19:32:16] UID:4 ACT:perfil_actualizado DESC: IP:::1
+[19:34:22] UID:4 ACT:perfil_actualizado DESC: IP:::1
+[19:34:30] UID:4 ACT:perfil_actualizado DESC: IP:::1
+[19:36:03] UID:4 ACT:mensaje_enviado DESC:a 5 IP:::1

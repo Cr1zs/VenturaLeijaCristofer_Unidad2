@@ -1,0 +1,7 @@
+/red-social-v2/vendor/
+
+/red-social-v2/.env
+
+/uploads/     # Excluir archivos subidos (imágenes)
+/dbdata/      # Excluir datos persistentes de la base de datos
+/logs/        # Excluir logs de la aplicación

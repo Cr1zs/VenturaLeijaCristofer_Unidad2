@@ -1,0 +1,15 @@
+[17:40:08] UID:9 ACT:registro DESC: IP:172.18.0.1
+[17:43:58] UID:10 ACT:registro DESC: IP:172.18.0.1
+[17:55:10] UID:10 ACT:login_success DESC: IP:172.18.0.1
+[17:56:45] UID:11 ACT:registro DESC: IP:172.18.0.1
+[17:57:01] UID:11 ACT:login_success DESC: IP:172.18.0.1
+[18:05:07] UID:11 ACT:mensaje_enviado DESC:a 4 IP:172.18.0.1
+[18:05:19] UID:11 ACT:perfil_actualizado DESC: IP:172.18.0.1
+[18:14:33] UID:11 ACT:mensaje_enviado DESC:a 4 IP:172.18.0.1
+[18:26:20] UID:10 ACT:login_success DESC: IP:172.18.0.1
+[18:26:24] UID:10 ACT:publicacion_creada DESC:solo texto IP:172.18.0.1
+[18:26:35] UID:10 ACT:publicacion_creada DESC:con imagen IP:172.18.0.1
+[18:26:57] UID:10 ACT:publicacion_eliminada DESC:Texto: hola | Fecha: 2025-10-20 18:26:35 IP:172.18.0.1
+[18:29:42] UID:10 ACT:login_success DESC: IP:172.18.0.1
+[18:29:50] UID:10 ACT:publicacion_creada DESC:con imagen IP:172.18.0.1
+[18:32:26] UID:10 ACT:publicacion_eliminada DESC:Texto: Hola | Fecha: 2025-10-20 18:29:50 IP:172.18.0.1

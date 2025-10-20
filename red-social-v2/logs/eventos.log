@@ -1,0 +1,11 @@
+[2025-07-14 23:16:52] Usuario 4: publicacion_creada -  - IP: ::1
+[2025-07-14 23:17:53] Usuario 5: registro -  - IP: ::1
+[2025-07-14 23:17:57] Usuario 5: login_success -  - IP: ::1
+[2025-07-14 23:18:04] Usuario 5: publicacion_creada -  - IP: ::1
+[2025-07-14 23:18:20] Usuario 4: login_success -  - IP: ::1
+[2025-07-14 23:19:41] Usuario 4: mensaje_enviado - destinatario 5 - IP: ::1
+[2025-07-14 23:19:56] Usuario 5: login_success -  - IP: ::1
+[2025-07-14 23:27:33] Usuario 4: login_success -  - IP: ::1
+[2025-07-14 23:31:09] Usuario 4: publicacion_creada - con imagen - IP: ::1
+[2025-07-14 23:31:25] Usuario 4: publicacion_creada - con imagen - IP: ::1
+[2025-07-14 23:32:03] Usuario 4: publicacion_creada - con imagen - IP: ::1
